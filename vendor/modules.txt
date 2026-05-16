@@ -83,7 +83,7 @@ github.com/google/gops/signal
 github.com/google/uuid
 # github.com/gopackage/ddp v0.0.0-20170117053602-652027933df4
 github.com/gopackage/ddp
-# github.com/gorilla/schema v1.2.0
+# github.com/gorilla/schema v1.4.1
 ## explicit
 github.com/gorilla/schema
 # github.com/gorilla/websocket v1.4.2
